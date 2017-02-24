@@ -1,1 +1,5 @@
-Welcome to the tscli wiki!
+# Welcome to the TSCLI Community!
+
+```js
+const TSCLI = (TS) => {JS};
+```
