@@ -1,5 +1,3 @@
-# Coding Guideline
-
 This coding guideline is copied from the _FURI Node Router_ project!!!
 
 ```
