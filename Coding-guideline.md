@@ -1,10 +1,45 @@
-This coding guideline is copied from the _FURI Node Router_ project!!!
+_This coding guideline is copied from the FURI project!_
 
 ```
 FURI - Fast Uniform Resource Identifier
 Copyright(c) 2016 Rajinder Yadav
 Labs DevMentor.org Crop. `<info@devmentor.org>`
 ```
+
+## Table of content
+
+* [Introduction](#introduction)
+* [No magic numbers](#no-magic-numbers)
+* [No hoisting](#no-hoisting)
+* [Null and undefined](#null-and-undefined)
+* [Semicolon](#semicolon)
+* [Indentation](#indentation)
+* [Braces](#braces)
+* [Quotes](#quotes)
+* [Commas](#commas)
+* [Equality operators](#equality-operators)
+* [Naming convention](#naming-convention)
+* [Constant](#constant)
+* [Naming File](#naming-file)
+* [Naming Variable](#naming-variable)
+* [Examples](#examples)
+* [Naming Class and Object property](#naming-class-and-object-property)
+* [Naming Class](#naming-class)
+* [Naming Function](#naming-function)
+* [Naming Interface](#naming-interface)
+* [Typing](#typing)
+* [Typing Function parameter](#typing-function-parameter)
+* [Typing Function return](#typing-function-return)
+* [Logging The first line of defence!](#logging-the-first-line-of-defence)
+* [Loops](#loops)
+* [What to log](#what-to-log)
+* [Error levels](#error-levels)
+* [Comment](#comment)
+* [Formatting and style](#formatting-and-style)
+* [Style](#style)
+* [Arrow function](#arrow-function)
+* [Testing](#testing)
+* [Code abstraction](#code-abstraction)
 
 ## Introduction
 
@@ -36,7 +71,7 @@ As soon as code is written, it instantly becomes an _Ancient artifact_. You must
 
 Make use of `const` values or `enums`, do not hard-code numbers or string literals.
 
-## No Hoisting
+## No hoisting
 
 Avoid hoisting, _always_ declare before use. Never use clever tricks to hoist functions inside function or code blocks.
 
@@ -99,13 +134,13 @@ Use long descriptive names. Reserve short or single letter names for loops or ut
 
 Variable name must be all uppercase.
 
-### Naming: File
+### Naming File
 
 A Filename _must_ be lowercase and use Kebab-case. Each word is separated with a hyphen "-". A filename _must_ use the proper extension or mime-type.
 
 `hello-word.ts`
 
-### Naming: Variable
+### Naming Variable
 
 A variable name _must_ be lowercase and use snake_casing. Words are separated with an underscore "_".
 
@@ -140,7 +175,7 @@ Variable declared using `const` must be in uppercase;
 let API_VERSIONS: string = "v0.1.0";
 ```
 
-## Naming: Class and Object Property
+## Naming Class and Object property
 
 Object variable name follow the same naming convention defined earlier.
 
@@ -155,7 +190,7 @@ The only time the `public` access modified should be used is when the class acts
 
 For class variable access, use a method to control or restrict access. If you insist on having a property style access over method access, then make use of _getter_ and _setter_.
 
-## Naming: Class
+## Naming Class
 
 A Class name _must_ use PascalCase. Each word in the name is capitalized.
 
@@ -164,7 +199,7 @@ class HelloWorld {
 }
 ```
 
-## Naming: Function
+## Naming Function
 
 A Function name _must_ be camelCase, name starts lowercase and each word thereafter is capitalized.
 
@@ -173,7 +208,7 @@ function loadData() {
 }
 ```
 
-## Naming: Interface
+## Naming Interface
 
 A type Interface name _must_ be prefixed with an "I" and use Pascal-case.
 
@@ -189,12 +224,11 @@ interface ICallbackFunc {
 }
 ```
 
-
 ## Typing
 
 In TypeScript code, all types _must_ explicitly declare their type.
 
-## Typing: Function Parameter
+## Typing Function parameter
 
 Each function parameter _must_ have an explicit type.
 
@@ -229,7 +263,7 @@ Interface IUserModel {
 function insertUser( data: IUserModel )
 ```
 
-## Typing: Function Return
+## Typing Function return
 
 A function _must_ declare and explicit return type. For a function not returning a value, use the type "void".
 
@@ -239,7 +273,7 @@ function negate(val: number): void
 
 Avoid making use of the the type "any", when possible use the correct type.
 
-## Logging - First Line Of Defence!
+## Logging The first line of defence!
 
 Put considerable thought into logging, allow support to identify cause of issue and correct it without having to call you at 3AM! Also you want to be able to get up and running ASAP after an error, specially critical ones.
 
@@ -273,7 +307,7 @@ Do not use the `for` loop. Instead, use of one of the following:
 * `filter`
 * `reduce`
 
-## What To Log
+## What to Log
 
 Never log sensitive data like: User name, account, passwords.
 
@@ -292,7 +326,7 @@ Each log statement **must** end with a period.
 
 For all major errors, dump the stack to file!
 
-## Error Levels
+## Error levels
 
 ```js
 Debug    - For development, never should see in production logs.    l
@@ -365,3 +399,4 @@ All code _must_ have a set of unit tests.
 Keep the code as simple and easy to read from a single place. Do not abstract design, this overloads the mind and causes context-switching. Abstract code only when it is _absolutely_ necessary, re-think of an alternative simpler design first. Do not over engineer code for the future, extra code, API, functions that do not get used as _dead-code_.
 
 The best thing a programmer can do is delete code!
+
