@@ -1,6 +1,4 @@
-# Cutting a new Build
-
-Steps to follow when making a new release.
+## Steps to follow when making a new release.
 
 1. Update version in file, `package.json`
 1. Update version in file, `src/main.ts`
