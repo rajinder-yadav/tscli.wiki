@@ -5,15 +5,16 @@ Steps to follow when making a new release.
 1. Update version in file, `package.json`
 1. Update version in file, `src/main.ts`
 
-Open a terminal and typing the following commands from inside the project root folder:
+Open a terminal and type the following commands.
 
 ```sh
+cd <project-root>
 npm -g un tscli
 npm unlink
 npm run build
 ```
 
-When the build finished make sure to test it.
+When the build finishes, make sure to test it.
 
 ```sh
 cli -V
@@ -41,14 +42,22 @@ Test Web:
 npm run web
 ```
 
-1. A default browser should open display a simple web test page.
-1. Open an editor and change the content of `src/index.html`.
+1. A default browser should open and display a simple HTML test page.
+1. Open an editor and change the content of file, `src/index.html`.
 1. Save changes made to `index.html`.
 1. You should see the browser update with your changes.
 
 Once all the tests are passing, the new NPM module can be pushed up.
 
-From inside the project root folder, type:
+```sh
+git add -u
+git commit -m "message"
+git push origin
+```
+
+* Create a PR and make sure it's merged to _Master_ branch.
+* Now we need to publish to the NPM registry.
+* From inside the project root folder, type:
 
 ```sh
 npm login
@@ -67,8 +76,8 @@ Finally we need to test the module from the NPM registry. Type the following com
 
 ```sh
 npm unlink
-upm -g uninstall tscli
-npm -g install tslic
+upm -g un tscli
+npm -g i tslic
 cli -V
 ```
 
