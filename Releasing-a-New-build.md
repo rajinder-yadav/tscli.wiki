@@ -3,7 +3,7 @@
 Steps to follow when making a new release.
 
 1. Update version in file, `package.json`
-1. Update version in `src/main.ts`
+1. Update version in file, `src/main.ts`
 
 Open a terminal and typing the following commands from inside the project root folder:
 
