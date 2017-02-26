@@ -47,6 +47,8 @@ npm run web
 
 Once all the tests are passing, the new NPM module can be pushed up to the Github repository.
 
+* Update the _Changelog_ in the file, `changelog.md`. Add all the details.
+* Make update to the README in the file, `README.md`.
 * Make sure to tag the commit with the version number.
 
 ```sh
