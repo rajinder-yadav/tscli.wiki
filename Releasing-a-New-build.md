@@ -47,12 +47,15 @@ npm run web
 1. Save changes made to `index.html`.
 1. You should see the browser update with your changes.
 
-Once all the tests are passing, the new NPM module can be pushed up.
+Once all the tests are passing, the new NPM module can be pushed up to the Github repository.
+
+* Make sure to tag the commit with the version number.
 
 ```sh
 git add -u
 git commit -m "message"
-git push origin
+git tag <version>
+git push origin --tags
 ```
 
 * Create a PR and make sure it's merged to _Master_ branch.
