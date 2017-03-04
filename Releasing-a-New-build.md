@@ -22,10 +22,16 @@ cli new demo
 cd demo
 ```
 
-Test demo app:
+Test demo app (prod build):
 
 ```sh
 npm start
+```
+
+Test demo app (dev build):
+
+```sh
+npm run dev
 ```
 
 Test Unit test:
