@@ -5,7 +5,6 @@ _This coding guideline is copied from the FURI project!_
 ```
 FURI - Fast Uniform Resource Identifier
 Copyright(c) 2016 Rajinder Yadav
-Labs DevMentor.org Crop. `<info@devmentor.org>`
 ```
 
 ## Table of content
