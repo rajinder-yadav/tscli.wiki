@@ -1,11 +1,10 @@
 _This coding guideline is copied from the FURI project!_
 
-# Coding Guideline
-
 ```
 FURI - Fast Uniform Resource Identifier
 Copyright(c) 2016 Rajinder Yadav
 ```
+# Coding Guideline
 
 ## Table of content
 
