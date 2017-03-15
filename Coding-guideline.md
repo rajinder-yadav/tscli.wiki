@@ -79,7 +79,7 @@ Avoid hoisting, _always_ declare before use. Never use clever tricks to hoist fu
 
 _Never_ use `null` in the code, always use `undefined` to declare something has no value.
 
-As a result you can always make use of `===` over `==` for checking an `undefined` value. Using `===` is much faster and also avoid type coersion.
+As a result you can always make use of `===` over `==` for checking an `undefined` value. Using `===` is much faster and also avoids type coercion.
 
 ## Semicolon
 
