@@ -1,5 +1,7 @@
 _This coding guideline is copied from the FURI project!_
 
+# Coding Guideline
+
 ```
 FURI - Fast Uniform Resource Identifier
 Copyright(c) 2016 Rajinder Yadav
@@ -77,7 +79,9 @@ Avoid hoisting, _always_ declare before use. Never use clever tricks to hoist fu
 
 ## Null and undefined
 
-_Never_ use `null` in the code, always use `undefined` to declare something have no value.
+_Never_ use `null` in the code, always use `undefined` to declare something has no value.
+
+As a result you can always make use of `===` over `==` for checking an `undefined` value. Using `===` is much faster and also avoid type coersion.
 
 ## Semicolon
 
@@ -172,7 +176,7 @@ let status_code: number = -1;
 Variable declared using `const` must be in uppercase;
 
 ```js
-let API_VERSIONS: string = "v0.1.0";
+const API_VERSIONS: string = "v0.1.0";
 ```
 
 ## Naming Class and Object property
@@ -399,4 +403,3 @@ All code _must_ have a set of unit tests.
 Keep the code as simple and easy to read from a single place. Do not abstract design, this overloads the mind and causes context-switching. Abstract code only when it is _absolutely_ necessary, re-think of an alternative simpler design first. Do not over engineer code for the future, extra code, API, functions that do not get used as _dead-code_.
 
 The best thing a programmer can do is delete code!
-
