@@ -2,6 +2,7 @@
 
 1. Update version in file, `package.json`
 1. Update version in file, `src/main.ts`
+1. README
 
 Open a terminal and type the following commands.
 
